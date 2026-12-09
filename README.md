@@ -93,6 +93,10 @@ Eight configurable highlight slots let you color-code log lines by pattern. Each
 
 Colors can be specified as a named color (red, yellow, cyan, green, blue, magenta, orange, white) or a hex value (#RRGGBB). A rule with an unrecognized color is skipped, with a warning in the log.
 
+## AI Disclosure
+
+Most of this mod's code was written by AI coding assistants: Claude (through Claude Code), and earlier Gemini and Google Antigravity. I lead the work: I design the features, direct the changes, review every change and test each release in-game before it ships. This README and the mod page text are also drafted with AI, and edited by me. The full source and its development history are on [GitHub](https://github.com/malafein/UnityLogViewer).
+
 ## Changelog
 
 See `CHANGELOG.md` for version history.
